@@ -371,7 +371,7 @@ document.addEventListener('DOMContentLoaded', function () {
     <h2>Where the site is, and the homes around it</h2>
     <p class="lead">The Hercules site is Caldwell County's Reinvestment Zone #2, 611 acres north of SH 142 between SH 80 and FM 1984.<span class="sup"><a href="#src21">21</a></span> About 1,200 people lived within 1 mile of the site's edge and about 3,800 within 2 miles in the 2020 Census.<span class="sup"><a href="#src38">38</a></span></p>
     <div class="map-key"><span style="--k:rgba(236,72,153,.15);--kb:#ec4899">Hercules site (Reinvestment Zone #2)</span><span style="--k:#e5e510;--kb:#1f2937">Homes: residential parcels, and buildings on home tracts over 25 acres (2026 appraisal rolls)</span><span style="--k:#ffffff;--kb:#64748b">Dashed rings: 1/2, 1 and 2 miles from the edge of the site</span></div>
-    <a class="mapfig" href="interactive_map.html#l=zone2,z2rings,homes&amp;v=29.8655,-97.8317,13&amp;b=0" aria-label="Open the interactive map at the Hercules site"><img src="maps/hercules-site-homes.jpg" width="865" height="721" alt="Aerial map of the 611-acre Hercules site with dashed rings at one-half, one and two miles from its edge and homes highlighted in yellow, including neighborhoods along SH 80, Martindale to the south, Reedville to the north and Maxwell to the northeast." loading="lazy"></a>
+    <a class="mapfig" href="interactive_map.html#l=zone2,z2rings,homes&amp;v=29.8655,-97.8317,13&amp;b=0" aria-label="Open the interactive map at the Hercules site"><img src="maps/hercules-site-homes.jpg" width="865" height="721" alt="Aerial map of the 611-acre Hercules site with dashed rings at one-half, one and two miles from its edge and homes highlighted in yellow, including neighborhoods along SH 80, Martindale to the south, Reedville to the northwest and Maxwell to the northeast." loading="lazy"></a>
     <p><a class="btn-map" href="interactive_map.html#l=zone2,z2rings,homes&amp;v=29.8655,-97.8317,13&amp;b=0">Open the interactive map &rarr;</a></p>
     <details class="data"><summary>Show the data and sources</summary><div class="inner">
       <div class="tbl"><table>
@@ -548,6 +548,96 @@ document.addEventListener('DOMContentLoaded', function () {
       <p>TCEQ: "A minor source is a named or un-named source with regulated pollutant emissions that are less than the major source thresholds (100 tpy for named sources or 250 tpy for un-named sources)." A source that is major for one regulated pollutant is major for all regulated pollutants.<span class="sup"><a href="#src36">36</a></span></p>
       <p>Caldwell, Hays and Travis counties are designated attainment/unclassifiable for the 2015 ozone standard.<span class="sup"><a href="#src13">13</a></span> Nonattainment review, which requires emission offsets, applies in areas that do not meet a standard.<span class="sup"><a href="#src36">36</a></span></p>
       <p>Cleveland's permit sets a plantwide VOC limit of 1,406.4 tons per year; its actual emissions were 233 to 351 tons per year from 2019 to 2024.<span class="sup"><a href="#src5">5</a></span><span class="sup"><a href="#src41">41</a></span></p>
+    </div></details>
+
+    <!-- AIR MODEL (part of section 2) -->
+    <h3 id="air-model" style="margin:26px 0 6px">Where the air would go <span class="est">ESTIMATE</span></h3>
+    <p class="lead">Wind decides where pollution goes. Hourly winds at San Marcos Regional Airport, about 2.5 miles from the site, would have carried air from the site toward the north or northwest in 42% of hours from 2016 to 2025, and toward the south or southwest in 26%. Air moved toward the east in 2% of hours.<span class="sup"><a href="#src65">65</a></span></p>
+    <div class="fig">
+      <svg viewBox="0 0 420 372" style="min-width:0;max-width:560px" role="img" aria-label="Share of hours that air from the site moves toward each direction, San Marcos airport 2016 to 2025 (Austin-Bergstrom 2020 to 2024 in parentheses): north 27.5% (32.7), northeast 6.7% (7.9), east 2.0% (5.5), southeast 6.8% (5.8), south 16.4% (14.7), southwest 9.7% (9.4), west 6.4% (6.7), northwest 14.9% (14.3).">
+        <text x="0" y="14" font-size="14" font-weight="700" fill="#1a2330">Air from the site moves toward...</text>
+        <text x="0" y="43" font-size="14" font-weight="700" fill="#1a2330">North</text>
+        <text x="0" y="57" font-size="12" fill="#64748b">Hymeadow, Sunset Oaks</text>
+        <rect x="118" y="32" width="180.7" height="16" fill="#b45309"/>
+        <rect x="118" y="51" width="214.9" height="5" fill="#1e3a5f"/>
+        <text x="304.7" y="45" font-size="14" font-weight="700" fill="#9a3412">28%</text>
+        <text x="0" y="81" font-size="14" font-weight="700" fill="#1a2330">Northeast</text>
+        <text x="0" y="95" font-size="12" fill="#64748b">Maxwell</text>
+        <rect x="118" y="70" width="44.0" height="16" fill="#b45309"/>
+        <rect x="118" y="89" width="51.9" height="5" fill="#1e3a5f"/>
+        <text x="168.0" y="83" font-size="14" font-weight="700" fill="#9a3412">7%</text>
+        <text x="0" y="119" font-size="14" font-weight="700" fill="#1a2330">East</text>
+        <rect x="118" y="108" width="13.1" height="16" fill="#b45309"/>
+        <rect x="118" y="127" width="36.1" height="5" fill="#1e3a5f"/>
+        <text x="137.1" y="121" font-size="14" font-weight="700" fill="#9a3412">2%</text>
+        <text x="0" y="157" font-size="14" font-weight="700" fill="#1a2330">Southeast</text>
+        <rect x="118" y="146" width="44.7" height="16" fill="#b45309"/>
+        <rect x="118" y="165" width="38.1" height="5" fill="#1e3a5f"/>
+        <text x="168.7" y="159" font-size="14" font-weight="700" fill="#9a3412">7%</text>
+        <text x="0" y="195" font-size="14" font-weight="700" fill="#1a2330">South</text>
+        <text x="0" y="209" font-size="12" fill="#64748b">Martindale</text>
+        <rect x="118" y="184" width="107.8" height="16" fill="#b45309"/>
+        <rect x="118" y="203" width="96.6" height="5" fill="#1e3a5f"/>
+        <text x="231.8" y="197" font-size="14" font-weight="700" fill="#9a3412">16%</text>
+        <text x="0" y="233" font-size="14" font-weight="700" fill="#1a2330">Southwest</text>
+        <rect x="118" y="222" width="63.7" height="16" fill="#b45309"/>
+        <rect x="118" y="241" width="61.8" height="5" fill="#1e3a5f"/>
+        <text x="187.7" y="235" font-size="14" font-weight="700" fill="#9a3412">10%</text>
+        <text x="0" y="271" font-size="14" font-weight="700" fill="#1a2330">West</text>
+        <text x="0" y="285" font-size="12" fill="#64748b">San Marcos</text>
+        <rect x="118" y="260" width="42.1" height="16" fill="#b45309"/>
+        <rect x="118" y="279" width="44.0" height="5" fill="#1e3a5f"/>
+        <text x="166.1" y="273" font-size="14" font-weight="700" fill="#9a3412">6%</text>
+        <text x="0" y="309" font-size="14" font-weight="700" fill="#1a2330">Northwest</text>
+        <text x="0" y="323" font-size="12" fill="#64748b">Reedville</text>
+        <rect x="118" y="298" width="97.9" height="16" fill="#b45309"/>
+        <rect x="118" y="317" width="94.0" height="5" fill="#1e3a5f"/>
+        <text x="221.9" y="311" font-size="14" font-weight="700" fill="#9a3412">15%</text>
+        <rect x="0" y="338" width="14" height="10" fill="#b45309"/><text x="20" y="347" font-size="12" fill="#1a2330">San Marcos airport, 2016-2025 (share of all hours)</text>
+        <rect x="0" y="356" width="14" height="5" fill="#1e3a5f"/><text x="20" y="363" font-size="12" fill="#1a2330">Austin-Bergstrom, 2020-2024 (TCEQ permit data)</text>
+      </svg>
+    </div>
+    <p class="small">The thin blue bars are Austin-Bergstrom airport, the weather station in the data set TCEQ provides for air permit modeling in Caldwell County: 47% of hours toward the north or northwest and 24% toward the south or southwest.<span class="sup"><a href="#src66">66</a></span> Calm hours, when the wind has no direction, are not counted (9.5% and 2.9% of hours), so each set adds up to less than 100%.</p>
+
+    <figure class="mapfig" style="margin:16px auto 8px;max-width:720px">
+      <video id="plume-video" controls autoplay muted loop playsinline preload="auto" poster="maps/air/hercules-voc-plume-2025-poster.jpg" style="display:block;width:100%;height:auto" aria-label="Animated map of 2025 showing the modeled 24-hour average paint-shop VOC plume from the center of the Hercules site moving with the winds, most often north toward Reedville, Sunset Oaks and Hymeadow, and south toward Martindale and the San Marcos River. Downtown San Marcos, Maxwell, the San Marcos airport and the main highways are labeled.">
+        <source src="maps/air/hercules-voc-plume-2025.mp4" type="video/mp4">
+      </video>
+    </figure>
+    <script>
+      (function () {
+        var v = document.getElementById('plume-video');
+        if (v && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); }
+      })();
+    </script>
+    <p class="small">The map runs through 2025 and repeats (about 90 seconds). Each frame shows the paint-shop VOC concentration averaged over about a day (hours nearest the date shown count most), moving ahead 2 hours at a time, using hourly winds at San Marcos airport and emissions of about 493 tons a year (Cleveland's 2019-2024 average &times; 1.7) released from a paint shop in the middle of the site. Dots are homes. Roads, river and place names: OpenStreetMap.<span class="sup"><a href="#src69">69</a></span></p>
+
+    <p>The figures below come from AERMOD, the model EPA requires for air permits, run with five years of hourly weather from San Marcos Regional Airport (2020-2024) and a modeled 2 million sq ft building.<span class="sup"><a href="#src65">65</a></span><span class="sup"><a href="#src68">68</a></span> Averaged over a year, with the paint shop in the middle of the site, AERMOD puts 372 homes at 2 micrograms per cubic meter (&micro;g/m&sup3;) or more of paint-shop VOCs, and 24 homes at 5 or more. The agreements do not fix where the building goes. The Hercules Development Standards allow principal buildings "twenty (20) feet" from the property line and set "The maximum height on the Project Site" at "ninety (90) feet."<span class="sup"><a href="#src67">67</a></span> With the paint shop at the allowed spot closest to each home, 626 homes are at 2 or more and 237 at 5 or more.</p>
+    <div class="tbl"><table>
+      <thead><tr><th>Homes at or above this annual average (paint-shop VOCs)</th><th>Paint shop in the middle</th><th>Paint shop at the closest allowed spot</th></tr></thead>
+      <tbody>
+        <tr><th>2 &micro;g/m&sup3;</th><td>372 (1,047)</td><td>626 (2,415)</td></tr>
+        <tr><th>5 &micro;g/m&sup3;</th><td>24 (51)</td><td>237 (266)</td></tr>
+        <tr><th>10 &micro;g/m&sup3;</th><td>0 (0)</td><td>26 (59)</td></tr>
+        <tr><th>20 &micro;g/m&sup3;</th><td>0 (0)</td><td>6 (6)</td></tr>
+        <tr><th>Highest at any home</th><td>6 (7)</td><td>34 (47)</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small">San Marcos airport weather; in parentheses, the same run with TCEQ's Caldwell County weather data, which uses Austin-Bergstrom airport.<span class="sup"><a href="#src66">66</a></span> Homes are the 5,563 home parcels on this site's map (see the <a href="#map">map above</a>). "Closest allowed spot" is figured separately for each home, so the column shows the most any one placement could put on each home, not one single layout. At 249 tons a year, just under the 250-ton PSD threshold, every value is about half.</p>
+    <p><a class="btn-map" href="interactive_map.html#l=zone2,airvoc,airworst,homes&amp;v=29.875,-97.85,12&amp;b=0">See these estimates on the interactive map &rarr;</a></p>
+
+    <details class="data"><summary>Show the method and assumptions</summary><div class="inner">
+      <a class="mapfig" style="max-width:720px;margin:12px auto 8px" href="maps/air/hercules-voc-annual-map.jpg" target="_blank" rel="noopener"><img src="maps/air/hercules-voc-annual-map.jpg" width="1096" height="943" alt="Map of AERMOD's annual average paint-shop VOC around the Hercules site. Shaded bands for the paint shop in the middle of the site stretch north toward Reedville and the San Marcos city limits and south toward Martindale; solid and dashed outlines show the 5 and 2 microgram bands if the paint shop sat at the closest allowed spot to each place." loading="lazy"></a>
+      <p class="small">AERMOD annual average, San Marcos airport weather, 2020-2024. Shading: paint shop in the middle of the site. Solid and dashed outlines: paint shop at the allowed spot closest to each place. Roads, river and place names: OpenStreetMap.<span class="sup"><a href="#src69">69</a></span></p>
+      <ul style="font-size:.86rem;line-height:1.7;padding-left:18px">
+        <li><strong>Emissions:</strong> Cleveland's actual VOC emissions, 2019-2024 (233 to 351 tons a year, average 296), multiplied by building size, 2.0 &divide; 1.2 million sq ft. Result: about 493 tons a year (388 to 585).<span class="sup"><a href="#src5">5</a></span><span class="sup"><a href="#src41">41</a></span> Daimler says "primary air emissions are expected to originate from vehicle painting and coating operations."<span class="sup"><a href="#src2">2</a></span> Cleveland's permit lists 25 paint spray booths and 12 paint drying ovens.<span class="sup"><a href="#src52">52</a></span></li>
+        <li><strong>Building and stacks (assumed):</strong> a 2 million sq ft building, 46 feet tall, 2,000 by 1,000 feet, lined up with the long side of the site; a 300,000 sq ft paint shop section 79 feet tall; four spray-booth exhaust stacks (85% of the VOCs) and two oven stacks (15%), all 89 feet, under the 90-foot cap. The Hercules Development Standards cap height at 90 feet, with "administrative authority to approve a ten percent modification."<span class="sup"><a href="#src67">67</a></span> Stack sizes and flows are typical values, not Daimler's.</li>
+        <li><strong>Placement:</strong> the site maps in the interlocal agreement (Exhibits A, A-1 and A-2) are placeholders in the November 25 draft.<span class="sup"><a href="#src67">67</a></span> Results were figured for every paint-shop position, 150 meters apart, that fits inside the 611 acres with the 20-foot setback (81 positions).</li>
+        <li><strong>Rules on emissions:</strong> the interlocal agreement states: "The Parties acknowledge that emissions from the Business will exclusively be subject to all applicable state and federal air quality and emissions standards." (Section 3.8)<span class="sup"><a href="#src67">67</a></span> TCEQ's permit review, including Best Available Control Technology, would set the plant's actual limits (see the table above).</li>
+        <li><strong>Model:</strong> EPA's AERMOD (with building downwash from EPA's BPIPPRM program), regulatory default options, flat terrain.<span class="sup"><a href="#src68">68</a></span> It does not include ozone chemistry. It is not TCEQ's or Daimler's modeling; an air permit application would include the company's own.</li>
+        <li><strong>Weather:</strong> San Marcos Regional Airport hourly observations (NOAA station 722539-12979), 2020-2024, processed with EPA's AERMET program with Fort Worth upper-air soundings, the station TCEQ pairs with Caldwell County, and TCEQ's Caldwell County surface values (albedo 0.24, Bowen ratio 0.63, roughness 0.05 meters).<span class="sup"><a href="#src65">65</a></span><span class="sup"><a href="#src66">66</a></span><span class="sup"><a href="#src70">70</a></span> San Marcos airport has no 1-minute wind records, so light winds are more often recorded as calm, and AERMOD skips calm hours. TCEQ's Austin-Bergstrom data, shown in parentheses above, include 1-minute winds.</li>
+        <li><strong>Animation and wind chart:</strong> San Marcos Regional Airport hourly observations (72,047 hours, 2016-2025).<span class="sup"><a href="#src65">65</a></span> The animation uses a simpler Gaussian plume model (Pasquill-Gifford stability, Briggs rural dispersion) with a 49-foot release and no plume rise, so it is meant to show where the air goes over the year, not exact levels.</li>
+      </ul>
     </div></details>
   </div>
 
@@ -878,6 +968,12 @@ document.addEventListener('DOMContentLoaded', function () {
       <li id="src62"><strong>City of San Marcos</strong>, staff memo for <a href="https://san-marcos-tx.legistar.com/LegislationDetail.aspx?ID=8331211&GUID=A676E10B-3896-4D4E-962F-BA87AF0C3C07" target="_blank" rel="noopener">Resolution 2026-220R</a>, Chapter 380 Economic Development Incentive and 212 Development Agreement with Daimler Truck North America, LLC, December 1, 2026 Council agenda (Legistar "Legislation Details (With Text)," printed November 25, 2026; <a href="docs/city-res-2026-220r-staff-memo-2026-11-25.pdf" target="_blank" rel="noopener">archived copy</a>; <a href="docs/city-res-2026-220r-staff-memo-2026-11-24.pdf" target="_blank" rel="noopener">November 24 version</a>).</li>
       <li id="src63"><strong>City of San Marcos and Daimler Truck North America LLC</strong>, Chapter 380 Economic Development Incentive and Development Agreement (Project Hercules), first reading draft attached to <a href="https://san-marcos-tx.legistar.com/LegislationDetail.aspx?ID=8331211&GUID=A676E10B-3896-4D4E-962F-BA87AF0C3C07" target="_blank" rel="noopener">Resolution 2026-220R</a>, December 1, 2026 Council agenda (<a href="docs/city-res-2026-220r-chapter-380-agreement-first-reading.pdf" target="_blank" rel="noopener">archived copy</a>).</li>
       <li id="src64"><strong>City of San Marcos and Franklin Mountain San Marcos 1, LP</strong>, Modification to Amended and Restated Development Agreement, attached to <a href="https://san-marcos-tx.legistar.com/LegislationDetail.aspx?ID=8331210&GUID=1ADA9046-D384-4E14-A580-7998C17CB3BF" target="_blank" rel="noopener">Resolution 2026-215R</a> (PDA-22-07(B)), December 1, 2026 Council agenda, Section 2.4 (<a href="docs/city-res-2026-215r-da-modification-2026-11-25.pdf" target="_blank" rel="noopener">archived copy</a>; <a href="docs/city-res-2026-215r-staff-memo-2026-11-25.pdf" target="_blank" rel="noopener">staff memo</a>).</li>
+      <li id="src65"><strong>Iowa Environmental Mesonet</strong>, <a href="https://mesonet.agron.iastate.edu/request/download.phtml?network=TX_ASOS" target="_blank" rel="noopener">ASOS-AWOS-METAR data download</a>, San Marcos Regional Airport (HYI), hourly wind direction, wind speed and sky cover, January 2016 through December 2025.</li>
+      <li id="src66"><strong>TCEQ</strong>, <a href="https://www.tceq.texas.gov/permitting/air/modeling/aermod-datasets.html" target="_blank" rel="noopener">Meteorological Data for Refined Screening with AERMOD</a>, Caldwell County five-year data set (AERMET version 24142; Austin-Bergstrom surface station 13904, Fort Worth upper air 03990; 2020-2024).</li>
+      <li id="src67"><strong>City of San Marcos and Caldwell County</strong>, Interlocal Cooperative Agreement for Regulation of Development within the Hercules Tract, with Exhibit B "Development Standards and Permitting Process," draft attached to <a href="https://san-marcos-tx.legistar.com/LegislationDetail.aspx?ID=8331212&amp;GUID=25A888D1-B514-4FFC-B5DE-1350F2ADC98D" target="_blank" rel="noopener">Resolution 2026-219R</a> on November 25, 2026 (<a href="docs/city-res-2026-219r-interlocal-agreement-2026-11-25.pdf" target="_blank" rel="noopener">archived copy</a>).</li>
+      <li id="src68"><strong>U.S. EPA</strong>, <a href="https://www.epa.gov/scram/air-quality-dispersion-modeling-preferred-and-recommended-models" target="_blank" rel="noopener">Preferred and Recommended Models: AERMOD Modeling System</a>; <a href="https://www.epa.gov/scram/air-quality-dispersion-modeling-related-model-support-programs" target="_blank" rel="noopener">BPIPPRM</a>.</li>
+      <li id="src69"><strong>OpenStreetMap contributors</strong>, <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> (roads, rivers and place names, retrieved December 1, 2026).</li>
+      <li id="src70"><strong>NOAA National Centers for Environmental Information</strong>, <a href="https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database" target="_blank" rel="noopener">Integrated Surface Database</a>, San Marcos Regional Airport (722539-12979), 2020-2024; <a href="https://www.ncei.noaa.gov/products/weather-balloon/integrated-global-radiosonde-archive" target="_blank" rel="noopener">Integrated Global Radiosonde Archive</a>, Fort Worth (USM00072249).</li>
     </ol>
   </div>
 

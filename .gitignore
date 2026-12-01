@@ -25,6 +25,9 @@ compliance_report.html
 !maps/*.pdf
 !maps/data/
 !maps/data/*.geojson
+!maps/air/
+!maps/air/*.jpg
+!maps/air/*.mp4
 
 # Allow PDFs in the docs folder
 !docs/

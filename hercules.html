@@ -308,7 +308,17 @@ details.data .inner { padding: 4px 16px 16px; }
 .section ul li { margin-bottom: 5px; }
 .section .compare ul { font-size: inherit; }
 .tbl th { text-align: left; }
+.outcome { background: #f0fdf4; border-left: 4px solid #166534; border-radius: 6px; padding: 12px 16px; margin: 8px 0 14px; }
+.outcome p { font-size: .92rem; line-height: 1.6; color: #1a2330; }
+.outcome ul { margin-bottom: 6px; }
+.rm-box { position: relative; isolation: isolate; margin: 12px 0 6px; }
+#removal-map { height: 440px; border-radius: 8px; border: 1px solid #e2e8f0; background: #e5e7eb; }
+.leaflet-tooltip.rm-label { background: #fff; border: 1.5px solid #1e3a5f; border-radius: 6px; color: #1a2330; font: 700 .78rem/1.3 'Segoe UI', system-ui, sans-serif; padding: 4px 8px; box-shadow: 0 1px 3px rgba(0,0,0,.2); }
+.leaflet-tooltip.rm-label::before { display: none; }
+.rm-label small { display: block; font-weight: 400; font-size: .7rem; color: #475569; }
+@media (max-width: 640px) { #removal-map { height: 340px; } }
 </style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -357,7 +367,7 @@ document.addEventListener('DOMContentLoaded', function () {
   <h1>Project Hercules: The Daimler Agreements</h1>
   <p class="sub">
     Daimler Truck North America plans a truck plant on about 611 acres in Caldwell County, between SH 80 and SH 142.
-    The San Marcos City Council votes on the agreements for it on December 1 and December 15, 2026.
+    The San Marcos City Council approved the first three items on December 1, 2026. The second reading of the Daimler agreement is set for December 15.
     This page explains each item in plain terms, quoting the City's documents.
   </p>
 </div>
@@ -370,7 +380,7 @@ document.addEventListener('DOMContentLoaded', function () {
       <div class="stat-box"><div class="stat-num">611 acres</div><div class="stat-label">about 374 in the San Marcos ETJ and 237 in unincorporated Caldwell County<span class="sup"><a href="#s2">2</a></span></div></div>
       <div class="stat-box"><div class="stat-num">3,200 jobs by 2033</div><div class="stat-label">minimum average wage $64,989<span class="sup"><a href="#s1">1</a></span></div></div>
       <div class="stat-box"><div class="stat-num">~$60.68 million</div><div class="stat-label">in City property tax rebates over 20 years, after annexation<span class="sup"><a href="#s2">2</a></span></div></div>
-      <div class="stat-box"><div class="stat-num">Dec. 1 and Dec. 15</div><div class="stat-label">City Council votes; Planning and Zoning presentation Dec. 8<span class="sup"><a href="#s4">4</a></span></div></div>
+      <div class="stat-box"><div class="stat-num">Dec. 15</div><div class="stat-label">second reading of the Daimler agreement; all three Dec. 1 items were approved<span class="sup"><a href="#s15">15</a></span></div></div>
     </div>
     <p class="small">Jump to: <a href="#schedule">schedule</a> &middot; <a href="#items">the three December 1 items</a> &middot; <a href="#terms">what the Daimler agreement says</a> &middot; <a href="#rules">rules on the site</a> &middot; <a href="#standards">the Development Standards</a> &middot; <a href="#removal">removing the land from the SMART Terminal agreement</a> &middot; <a href="#notposted">documents not yet posted</a>. For Daimler's existing plants (air permits, odor, fires, runoff, worker safety), see <a href="hercules_comparison.html">Comparison of Daimler's Truck Plants</a>.</p>
   </div>
@@ -381,7 +391,7 @@ document.addEventListener('DOMContentLoaded', function () {
     <div class="tbl"><table>
       <thead><tr><th>Date</th><th>Who</th><th>What</th></tr></thead>
       <tbody>
-        <tr><th>Tue., Dec. 1, 2026, 6 PM</th><td>San Marcos City Council</td><td>Item 11 (<a href="https://san-marcos-tx.legistar.com/LegislationDetail.aspx?ID=8331210&amp;GUID=1ADA9046-D384-4E14-A580-7998C17CB3BF" target="_blank" rel="noopener">Res. 2026-215R</a>), item 12 (<a href="https://san-marcos-tx.legistar.com/LegislationDetail.aspx?ID=8331212&amp;GUID=25A888D1-B514-4FFC-B5DE-1350F2ADC98D" target="_blank" rel="noopener">Res. 2026-219R</a>) and item 13 (<a href="https://san-marcos-tx.legistar.com/LegislationDetail.aspx?ID=8331211&amp;GUID=A676E10B-3896-4D4E-962F-BA87AF0C3C07" target="_blank" rel="noopener">Res. 2026-220R</a>), described <a href="#items">below</a>. Item 11 has a public hearing.<span class="sup"><a href="#s9">9</a></span></td></tr>
+        <tr><th>Tue., Dec. 1, 2026, 6 PM</th><td>San Marcos City Council</td><td>Item 11 (<a href="https://san-marcos-tx.legistar.com/LegislationDetail.aspx?ID=8331210&amp;GUID=1ADA9046-D384-4E14-A580-7998C17CB3BF" target="_blank" rel="noopener">Res. 2026-215R</a>), item 12 (<a href="https://san-marcos-tx.legistar.com/LegislationDetail.aspx?ID=8331212&amp;GUID=25A888D1-B514-4FFC-B5DE-1350F2ADC98D" target="_blank" rel="noopener">Res. 2026-219R</a>) and item 13 (<a href="https://san-marcos-tx.legistar.com/LegislationDetail.aspx?ID=8331211&amp;GUID=A676E10B-3896-4D4E-962F-BA87AF0C3C07" target="_blank" rel="noopener">Res. 2026-220R</a>), described <a href="#items">below</a>. Item 11 had a public hearing.<span class="sup"><a href="#s9">9</a></span> <strong>All three were approved.</strong><span class="sup"><a href="#s15">15</a></span></td></tr>
         <tr><th>Tue., Dec. 8, 2026</th><td>Planning and Zoning Commission</td><td>"a Planning and Zoning Commission informational presentation regarding this new Development Agreement"<span class="sup"><a href="#s4">4</a></span></td></tr>
         <tr><th>Tue., Dec. 15, 2026</th><td>San Marcos City Council</td><td>"a Council public hearing and consideration" of the new development agreement<span class="sup"><a href="#s4">4</a></span>; second reading of the Chapter 380 agreement (<a href="https://san-marcos-tx.legistar.com/LegislationDetail.aspx?ID=8331211&amp;GUID=A676E10B-3896-4D4E-962F-BA87AF0C3C07" target="_blank" rel="noopener">Res. 2026-220R</a>)<span class="sup"><a href="#s6">6</a></span></td></tr>
         <tr><th>Tue., Dec. 22, 2026, 9:30 AM</th><td>Caldwell County Commissioners Court</td><td>Public hearing "to consider the approval of a tax abatement agreement with Daimler Truck North America LLC"<span class="sup"><a href="#s8">8</a></span></td></tr>
@@ -395,6 +405,15 @@ document.addEventListener('DOMContentLoaded', function () {
   <!-- ITEMS -->
   <div class="section" id="items">
     <h2>The three December 1 items</h2>
+    <div class="outcome">
+      <p><strong>Outcome, December 1, 2026:</strong> Council approved all three items.<span class="sup"><a href="#s15">15</a></span></p>
+      <ul>
+        <li>Item 11: approved, with direction to put the buffers and greenbelt back on the land use plan exhibit for the remaining SMART Terminal land. Nothing else was changed.</li>
+        <li>Item 12: approved. The City stated that the agreement's end dates will be negotiated to match the Chapter 380 agreement. The final dates were not set at the meeting.</li>
+        <li>Item 13: approved on first reading. The City stated that some requests from residents are still being negotiated before the second reading on December 15.</li>
+      </ul>
+      <p class="small">The City has not yet posted the votes or minutes on Legistar. This summary is from the meeting.</p>
+    </div>
 
     <h3>Item 11: <a href="https://san-marcos-tx.legistar.com/LegislationDetail.aspx?ID=8331210&amp;GUID=1ADA9046-D384-4E14-A580-7998C17CB3BF" target="_blank" rel="noopener">Res. 2026-215R</a>, removing 319.589 acres from the SMART Terminal agreement</h3>
     <p>Franklin Mountain San Marcos 1, LP and the City would sign a "Modification to Amended and Restated Development Agreement." It states: "The Removal Tract is hereby released from the Development Agreement and the Removal Tract shall no longer be governed or regulated by the Development Agreement."<span class="sup"><a href="#s3">3</a></span> The same resolution gives "initial authorization" for a new development agreement for the combined 611 acres.<span class="sup"><a href="#s4">4</a></span> One vote; it includes a public hearing.</p>
@@ -604,7 +623,16 @@ document.addEventListener('DOMContentLoaded', function () {
   <!-- REMOVAL -->
   <div class="section" id="removal">
     <h2>Removing the land from the SMART Terminal agreement</h2>
-    <p class="lead">The SMART Terminal agreement gives the property 2,108 "LUEs" (living unit equivalents) of City wastewater service, a reserved share of sewer capacity. Those LUEs came from the Cotton Center agreement.</p>
+    <p class="lead">The 319.589-acre "Removal Tract" is the part of the Daimler site that is now under the SMART Terminal agreement. The rest of the 611 acres was never in that agreement. Council approved the release on December 1; it takes effect only when the conditions in <a href="#items">item 11</a> are met.<span class="sup"><a href="#s3">3</a></span><span class="sup"><a href="#s15">15</a></span></p>
+    <div class="map-key">
+      <span style="--k:rgba(213,94,0,.25);--kb:#D55E00">Franklin Mountain land (TriTexas site)</span>
+      <span style="--k:rgba(204,121,167,.35);--kb:#9E3D78">Daimler site, 611 acres</span>
+      <span style="--k:rgba(255,255,255,.75);--kb:#1f2937">Removal Tract, 319.589 acres</span>
+    </div>
+    <div class="rm-box"><div id="removal-map" role="img" aria-label="Map of the 319.589-acre Removal Tract within the 611-acre Daimler site and the Franklin Mountain land"></div></div>
+    <p class="small">Removal Tract plotted from the Kimley-Horn metes and bounds description (Exhibit A to Res. 2026-215R)<span class="sup"><a href="#s7">7</a></span>; Daimler site from Caldwell County Order 01-2027 (Reinvestment Zone #2, 611 acres); Franklin Mountain land from Caldwell Central Appraisal District parcels.</p>
+    <p><a class="btn-map" href="interactive_map.html#l=tri,zone2,pdab">See it on the interactive map &rarr;</a></p>
+    <p>The SMART Terminal agreement gives the property 2,108 "LUEs" (living unit equivalents) of City wastewater service, a reserved share of sewer capacity. Those LUEs came from the Cotton Center agreement.</p>
     <ul>
       <li>SMART Terminal agreement, Section 1.07.D.3: "The City confirms that, as originally allocated in the Cotton Center Development Agreement, Owner shall be entitled to use of 2,108 LUEs of Wastewater Service on the Property."<span class="sup"><a href="#s10">10</a></span> The Cotton Center agreement was terminated in November 2025 (Res. 2025-212R).<span class="sup"><a href="#s6">6</a></span></li>
       <li>SMART Terminal agreement, Section 1.05.A.3: "all water and wastewater impact fees to be charged by the City during the development of the Property will be the fees in effect as of March 19, 2019."<span class="sup"><a href="#s10">10</a></span></li>
@@ -643,6 +671,7 @@ document.addEventListener('DOMContentLoaded', function () {
       <li id="s12"><strong>Kimley-Horn</strong>, <a href="https://legistar2.granicus.com/san-marcos-tx/attachments/0fbe7d58-2d59-4dc0-8c8f-0e9d754c729e.pdf" target="_blank" rel="noopener">PDA-22-07(B) Resolution Attachment 1: Concept Plan</a> (Exhibit B: Conceptual Land Use Plan for the remaining land).</li>
       <li id="s13"><strong>City of San Marcos and Caldwell County</strong>, Interlocal Cooperative Agreement for Regulation of Development within the Hercules Tract, with Exhibit B "Development Standards and Permitting Process," draft attached to <a href="https://san-marcos-tx.legistar.com/LegislationDetail.aspx?ID=8331212&amp;GUID=25A888D1-B514-4FFC-B5DE-1350F2ADC98D" target="_blank" rel="noopener">Resolution 2026-219R</a> on November 25, 2026 (<a href="docs/city-res-2026-219r-interlocal-agreement-2026-11-25.pdf" target="_blank" rel="noopener">archived copy</a>, converted to PDF from the posted Word file).</li>
       <li id="s14"><strong>City of San Marcos GIS</strong>, Planning Case layer, <a href="https://smgis.sanmarcostx.gov/arcgis/rest/services/Planning/PlanningFeatures/MapServer/15/query?where=CaseNumber%3D%27PDA-26-01%27&amp;outFields=CaseNumber,ProjectName,CaseType,Status,ProjectDescription,Address,Meeting1,Meeting2,Meeting3&amp;returnGeometry=false&amp;f=html" target="_blank" rel="noopener">case PDA-26-01</a>, and Proposed Development layer (611.0-acre outline), checked November 28, 2026.</li>
+      <li id="s15"><strong>City of San Marcos</strong>, City Council regular meeting, December 1, 2026 (<a href="https://san-marcos-tx.legistar.com/MeetingDetail.aspx?LEGID=2186&amp;GID=395&amp;G=A985C174-8730-492A-8B08-D94B09C5E27D" target="_blank" rel="noopener">meeting record</a>). Votes and minutes not yet posted as of December 2, 2026.</li>
     </ol>
   </div>
 
@@ -686,6 +715,34 @@ document.addEventListener('DOMContentLoaded', function () {
   Citizens Against TriTexas - San Marcos, Texas - smartterminalcommunityinfo.github.io
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+(function () {
+  var el = document.getElementById('removal-map');
+  if (!el || !window.L) return;
+  var V = '2026-11-28b';  // keep in step with DATA_VERSION in interactive_map.html
+  var map = L.map(el, { scrollWheelZoom: false, dragging: !L.Browser.mobile, zoomSnap: 0.25 }).setView([29.865, -97.835], 14);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
+  function get(f) { return fetch('maps/data/' + f + '?v=' + V).then(function (r) { if (!r.ok) throw new Error(f); return r.json(); }); }
+  function label(ll, html) {
+    L.tooltip({ permanent: true, direction: 'center', className: 'rm-label', interactive: false }).setLatLng(ll).setContent(html).addTo(map);
+  }
+  Promise.all([get('tritexas_outline.geojson'), get('zone2.geojson'), get('pda_b_legal.geojson')]).then(function (r) {
+    L.geoJSON(r[0], { style: { color: '#D55E00', weight: 2.5, fillColor: '#D55E00', fillOpacity: 0.15 } }).addTo(map)
+      .bindPopup('<b>Franklin Mountain land (TriTexas site)</b><br>About 2,058 acres in Caldwell Central Appraisal District parcels.');
+    var site = L.geoJSON(r[1], { style: { color: '#9E3D78', weight: 2.5, dashArray: '8 5', fillColor: '#CC79A7', fillOpacity: 0.3 } }).addTo(map)
+      .bindPopup('<b>Daimler site, 611 acres</b><br>Caldwell 142 Reinvestment Zone #2 (County Order 01-2027, Nov. 12, 2026).');
+    L.geoJSON(r[2], { style: { color: '#1f2937', weight: 2.5, dashArray: '2 6', fillColor: '#ffffff', fillOpacity: 0.6 } }).addTo(map)
+      .bindPopup('<b>Removal Tract, 319.589 acres</b><br>Released from the SMART Terminal agreement by Res. 2026-215R, approved Dec. 1, 2026. The release takes effect only when Daimler buys the land, the Chapter 380 agreement is signed, the interlocal agreement is approved and the land is released from the County&#39;s Irish agreement, and is void if that has not happened by June 1, 2027.');
+    function fit() { map.invalidateSize(); map.fitBounds(site.getBounds(), { padding: [20, 20], animate: false }); }
+    fit();
+    var w = el.clientWidth;
+    window.addEventListener('resize', function () { if (el.clientWidth !== w) { w = el.clientWidth; fit(); } });
+    var c = L.geoJSON(r[2]).getBounds().getCenter();
+    label(c, 'Removal Tract<small>319.589 acres</small>');
+  }).catch(function () { el.innerHTML = '<p style="padding:20px;font-size:.9rem;">The map could not be loaded. <a href="interactive_map.html#l=tri,zone2,pdab">Open the interactive map</a>.</p>'; });
+})();
+</script>
 <script src="site-menu.js"></script>
 </body>
 </html>

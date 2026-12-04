@@ -278,6 +278,13 @@ details.data .inner { padding: 4px 16px 16px; }
 .tbl td.h, .tbl th.h { background: #fff7ed; }
 .tbl table.fit th, .tbl table.fit td { padding: 7px 5px; }
 .small { font-size: .78rem !important; color: #64748b !important; }
+.win { margin: 14px 0; padding: 12px 16px; border: 1px solid #fca5a5; border-left: 5px solid #b91c1c; border-radius: 8px; background: #fef2f2; font-size: .9rem; line-height: 1.6; }
+.win h3 { margin: 0 0 6px; color: #991b1b; }
+.section .win h3.win-title, .win h3.win-title { color: #991b1b; font-size: 1.25rem; font-weight: 800; line-height: 1.35; margin-bottom: 10px; }
+.win p { margin: 0 0 8px; }
+.win p:last-child { margin-bottom: 0; }
+.tl-hint { display: none; }
+@media (max-width: 640px) { .tl-hint { display: block; margin-bottom: 0; } }
 .tbl.side table { font-size: .86rem; line-height: 1.5; }
 .tbl.side tbody th { width: 22%; font-weight: 700; color: #1e3a5f; }
 .tbl.side thead th.sn, .tbl.side td:nth-of-type(1) { background: #eff6ff; }
@@ -610,7 +617,86 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
       </div>
     </details>
-    <p>The interlocal agreement and the new County development agreement are to end on "the fifth (5th) anniversary of the date on which the City makes the first Grant Payment." After annexation, the site is subject to City ordinances "as modified by Section 6.09, Section 6.12, and the Development Standards." (Section 6.08)<span class="sup"><a href="#s1">1</a></span> The interlocal agreement as posted states a different term: it "shall continue (a) until the Project Site is annexed into the City; or (ii) thirty (30) years after the effective date, unless renewed by written agreement of the Parties." (Section 9.1)<span class="sup"><a href="#s13">13</a></span></p>
+    <h3 style="margin-top:14px">How long these rules last</h3>
+    <p class="small">Which agreement governs the site, and for how long. Dates follow the example in Chapter 380 agreement Section 4.03 (annexation by the end of 2030, so Year 1 is 2031); actual dates depend on closing, construction and annexation. In the shaded group, orange means the rules apply through the interlocal agreement; red means they apply through the Chapter 380 agreement.</p>
+    <p class="small tl-hint">Scroll sideways to see the full timeline.</p>
+    <div class="fig" id="timeline">
+<svg viewBox="0 0 1000 362" role="img" aria-label="Timeline of which agreement governs the Hercules site. The SMART Terminal agreement applies until closing in 2027. County rules apply until annexation around 2031. The interlocal agreement ends at annexation as posted, or about 2037 under the Chapter 380 agreement; its Development Standards apply from closing, through the interlocal agreement before annexation and through the Chapter 380 agreement after, with no end date for expansions. The Chapter 380 agreement runs through grant Year 20, about 2050, with a 45-year cap around 2072. After annexation, City ordinances apply as modified by the Development Standards." style="min-width:820px">
+<rect x="0" y="130" width="1000" height="84" rx="6" fill="#fff7ed" stroke="#fdba74"/>
+<rect x="0" y="130" width="5" height="84" fill="#d97706"/>
+<line x1="240.0" y1="44" x2="240.0" y2="292" stroke="#e2e8f0"/><text x="240.0" y="38" font-size="12" text-anchor="middle" fill="#475569">2026</text>
+<line x1="299.2" y1="44" x2="299.2" y2="292" stroke="#e2e8f0"/><text x="299.2" y="38" font-size="12" text-anchor="middle" fill="#475569">2030</text>
+<line x1="373.2" y1="44" x2="373.2" y2="292" stroke="#e2e8f0"/><text x="373.2" y="38" font-size="12" text-anchor="middle" fill="#475569">2035</text>
+<line x1="447.2" y1="44" x2="447.2" y2="292" stroke="#e2e8f0"/><text x="447.2" y="38" font-size="12" text-anchor="middle" fill="#475569">2040</text>
+<line x1="521.2" y1="44" x2="521.2" y2="292" stroke="#e2e8f0"/><text x="521.2" y="38" font-size="12" text-anchor="middle" fill="#475569">2045</text>
+<line x1="595.2" y1="44" x2="595.2" y2="292" stroke="#e2e8f0"/><text x="595.2" y="38" font-size="12" text-anchor="middle" fill="#475569">2050</text>
+<line x1="669.2" y1="44" x2="669.2" y2="292" stroke="#e2e8f0"/><text x="669.2" y="38" font-size="12" text-anchor="middle" fill="#475569">2055</text>
+<line x1="743.2" y1="44" x2="743.2" y2="292" stroke="#e2e8f0"/><text x="743.2" y="38" font-size="12" text-anchor="middle" fill="#475569">2060</text>
+<line x1="817.2" y1="44" x2="817.2" y2="292" stroke="#e2e8f0"/><text x="817.2" y="38" font-size="12" text-anchor="middle" fill="#475569">2065</text>
+<line x1="891.2" y1="44" x2="891.2" y2="292" stroke="#e2e8f0"/><text x="891.2" y="38" font-size="12" text-anchor="middle" fill="#475569">2070</text>
+<line x1="965.2" y1="44" x2="965.2" y2="292" stroke="#e2e8f0"/><text x="965.2" y="38" font-size="12" text-anchor="middle" fill="#475569">2075</text>
+<rect x="314.0" y="46" width="296.0" height="244" fill="#ccfbf1" opacity=".35"/>
+<text x="462.0" y="22" font-size="12" font-weight="700" text-anchor="middle" fill="#0f766e">Grant Years 1 to 20 (tax rebates)</text>
+<text x="0" y="69" font-size="13" font-weight="700" fill="#1e3a5f">SMART Terminal agreement</text>
+<text x="0" y="84" font-size="11" fill="#64748b">(the 319 acres)</text>
+<rect x="240.0" y="60" width="20.69999999999999" height="20" rx="4" fill="#1e40af" opacity="1"/>
+<text x="268.7" y="74" font-size="12" fill="#1a2330">Released at closing</text>
+<text x="0" y="109" font-size="13" font-weight="700" fill="#1e3a5f">County rules</text>
+<text x="0" y="124" font-size="11" fill="#64748b">site in the County</text>
+<rect x="260.7" y="100" width="53.30000000000001" height="20" rx="4" fill="#64748b" opacity="1"/>
+<text x="322.0" y="114" font-size="12" fill="#1a2330">County keeps floodplain administration (Interlocal 3.5)</text>
+<text x="14" y="149" font-size="13" font-weight="700" fill="#1e3a5f">Interlocal agreement</text>
+<text x="14" y="164" font-size="11" fill="#64748b">with Caldwell County</text>
+<rect x="260.7" y="140" width="53.30000000000001" height="20" rx="4" fill="#d97706" opacity="1"/>
+<rect x="314.0" y="140" width="88.80000000000001" height="20" rx="4" fill="#d97706" opacity="0.45"/>
+<text x="410.8" y="154" font-size="12" fill="#1a2330">Ends at annexation (Sec. 9.1), or about 2037 under the 380 (Sec. 6.08)</text>
+<text x="14" y="189" font-size="13" font-weight="700" fill="#1e3a5f">Its Development Standards</text>
+<text x="14" y="204" font-size="11" fill="#64748b">(Exhibit B)</text>
+<rect x="260.7" y="180" width="53.30000000000001" height="20" rx="4" fill="#d97706" opacity="1"/>
+<rect x="314.0" y="180" width="656.0" height="20" rx="4" fill="#b91c1c" opacity="1"/>
+<path d="M970.0 175 L982.0 190 L970.0 205 z" fill="#b91c1c"/>
+<text x="322.0" y="194" font-size="12" fill="#fff" font-weight="600">All construction and expansions; through the 380 after annexation; continues after it (Secs. 6.08, 6.09, 11.17)</text>
+<text x="0" y="229" font-size="13" font-weight="700" fill="#1e3a5f">Chapter 380 agreement</text>
+<text x="0" y="244" font-size="11" fill="#64748b">with Daimler</text>
+<rect x="260.7" y="220" width="349.3" height="20" rx="4" fill="#0f766e" opacity="1"/>
+<text x="268.7" y="234" font-size="12" fill="#fff" font-weight="600">Ends after Year 20</text>
+<line x1="610.0" y1="230" x2="920.8" y2="230" stroke="#0f766e" stroke-width="3" stroke-dasharray="5 4"/><line x1="920.8" y1="220" x2="920.8" y2="240" stroke="#0f766e" stroke-width="2"/>
+<text x="914.8" y="254" font-size="11" text-anchor="end" fill="#0f766e">With extensions, 45 years at most (about 2072)</text>
+<text x="0" y="269" font-size="13" font-weight="700" fill="#1e3a5f">City ordinances</text>
+<text x="0" y="284" font-size="11" fill="#64748b">only as modified by the Standards</text>
+<rect x="314.0" y="260" width="656.0" height="20" rx="4" fill="#475569" opacity="1"/>
+<path d="M970.0 255 L982.0 270 L970.0 285 z" fill="#475569"/>
+<text x="322.0" y="274" font-size="12" fill="#fff" font-weight="600">After annexation; Exhibit B controls in any conflict</text>
+<line x1="260.7" y1="46" x2="260.7" y2="290" stroke="#1e3a5f" stroke-dasharray="3 3"/><text x="264.7" y="312" font-size="11" fill="#1e3a5f">Closing (by June 1, 2027)</text>
+<line x1="314.0" y1="46" x2="314.0" y2="290" stroke="#1e3a5f" stroke-dasharray="3 3"/><text x="318.0" y="326" font-size="11" fill="#1e3a5f">Annexation (Construction Completion by Dec. 31, 2030)</text>
+</svg>
+    </div>
+    <div class="win" id="rules-win">
+      <h3 class="win-title">Exhibit B overrides the City code for all construction on the site, for up to 45 years, and longer for expansions</h3>
+      <p>The Development Standards (interlocal agreement, Exhibit B) adopt the City code as it stood on March 19, 2019, and say: "In the event of a conflict between this Agreement and the SMDC or City's Codes and Ordinances, this Agreement shall control."<span class="sup"><a href="#s13">13</a></span></p>
+      <p>The Chapter 380 agreement says the same: the interlocal agreement, "including the Development Standards and the Permitting Process, shall control as to the standards and processes for the review, permitting, and inspection of development on the Project Site." (380 Section 11.01) After annexation, City ordinances apply only "as modified by Section 6.09, Section 6.12, and the Development Standards." (380 Section 6.08) Permitted uses apply "notwithstanding any restriction in the Development Code or other ordinance of the City." (380 Section 6.12)<span class="sup"><a href="#s1">1</a></span></p>
+      <p>This covers later construction too, not just the first plant. "The Company shall develop the Project Site and complete all phases of construction on the Project Site in accordance with the Development Standards." (380 Section 6.08) The agreement is a vested-rights permit for "all phases and expansions of the Business on the Project Site" (380 Section 6.09(b)), and improvements built under the Development Standards "may be repaired, replaced, modified, and expanded in accordance with the Development Standards." (380 Section 6.09(a)) Section 6.09 continues after the Chapter 380 agreement ends. (380 Section 11.17)<span class="sup"><a href="#s1">1</a></span></p>
+      <p class="small">One exception: for building, fire and similar codes, development fees and utility connections, a newer City standard applies to construction started after it takes effect, "only to the extent the later standard is applied uniformly within the City." (380 Section 6.09(b))<span class="sup"><a href="#s1">1</a></span></p>
+    </div>
+    <h3 style="margin-top:14px">If things do not go as planned</h3>
+    <ul>
+      <li><strong>If the release has not taken effect by June 1, 2027</strong> (Daimler buys the land and the other agreements are in place): it "shall be void and of no force or effect," and the SMART Terminal agreement stays in place.<span class="sup"><a href="#s3">3</a></span></li>
+      <li><strong>If the interlocal agreement ends before annexation:</strong> the Development Standards "shall continue to govern" the company's applications. (380 Section 6.08)<span class="sup"><a href="#s1">1</a></span></li>
+      <li><strong>If Daimler does not petition for annexation:</strong> "the City Development Agreement Release shall lapse as to the Project Site," and the SMART Terminal agreement terms come back. (380 Section 6.13)<span class="sup"><a href="#s1">1</a></span></li>
+    </ul>
+    <details class="data">
+      <summary>Exact wording for each step</summary>
+      <div class="inner">
+    <ul>
+      <li><strong>Before annexation:</strong> the interlocal agreement applies the Development Standards (Exhibit B) to the whole site. (Interlocal 3.2)<span class="sup"><a href="#s13">13</a></span></li>
+      <li><strong>When the interlocal agreement ends:</strong> the two agreements give different dates. The interlocal agreement as posted "shall continue (a) until the Project Site is annexed into the City; or (ii) thirty (30) years after the effective date." (Interlocal 9.1)<span class="sup"><a href="#s13">13</a></span> The Chapter 380 agreement has it end on "the fifth (5th) anniversary of the date on which the City makes the first Grant Payment." (380 Section 6.08)<span class="sup"><a href="#s1">1</a></span> On December 1, the City stated the interlocal agreement's end dates will be negotiated to match the Chapter 380 agreement.<span class="sup"><a href="#s15">15</a></span></li>
+      <li><strong>If the interlocal agreement ends before annexation:</strong> "the Development Standards and the Permitting Process as in effect immediately before the termination shall continue to govern applications filed by or on behalf of the Company." (380 Section 6.08)<span class="sup"><a href="#s1">1</a></span></li>
+      <li><strong>After annexation:</strong> the site follows City ordinances "as modified by Section 6.09, Section 6.12, and the Development Standards." (380 Section 6.08) For flood control and the storage and use of hazardous substances, "the standards set forth in the Development Standards and the permits issued to the Project by the Texas Commission on Environmental Quality and the United States Environmental Protection Agency shall govern the Project Site after annexation as a matter of contract." (380 Section 6.09(c))<span class="sup"><a href="#s1">1</a></span></li>
+      <li><strong>Later buildings and expansions:</strong> improvements built under the Development Standards "may be repaired, replaced, modified, and expanded in accordance with the Development Standards." (380 Section 6.09(a)) The agreement is a vested-rights permit for "all phases and expansions of the Business on the Project Site." (380 Section 6.09(b))<span class="sup"><a href="#s1">1</a></span></li>
+      <li><strong>After the Chapter 380 agreement ends</strong> (the year of the last of 20 grant payments, at most 45 years): Sections 6.09, 6.12 and 6.17 "survive the expiration or termination of this Agreement and any annexation of or release of the Project Site from the ETJ." (380 Section 11.17) Section 6.09 holds the expansion and vested-rights terms above, Section 6.12 the permitted uses, and Section 6.17 the performance standards (noise, smoke, odor) "only as modified by the Development Standards."<span class="sup"><a href="#s1">1</a></span></li>
+    </ul>
+      </div>
+    </details>
   </div>
 
   <!-- STANDARDS -->

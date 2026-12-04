@@ -278,6 +278,19 @@ details.data .inner { padding: 4px 16px 16px; }
 .tbl td.h, .tbl th.h { background: #fff7ed; }
 .tbl table.fit th, .tbl table.fit td { padding: 7px 5px; }
 .small { font-size: .78rem !important; color: #64748b !important; }
+.tbl.side table { font-size: .86rem; line-height: 1.5; }
+.tbl.side tbody th { width: 22%; font-weight: 700; color: #1e3a5f; }
+.tbl.side thead th.sn, .tbl.side td:nth-of-type(1) { background: #eff6ff; }
+.tbl.side thead th.dm, .tbl.side td:nth-of-type(2) { background: #fff7ed; }
+.tbl.side .cite { display: block; margin-top: 2px; font-size: .72rem; color: #64748b; }
+@media (max-width: 640px) {
+  .tbl.side table, .tbl.side tbody, .tbl.side tr, .tbl.side th, .tbl.side td { display: block; width: 100%; }
+  .tbl.side thead { display: none; }
+  .tbl.side tr { border: 1px solid #e2e8f0; border-radius: 8px; margin-bottom: 10px; overflow: hidden; }
+  .tbl.side tbody th { width: 100%; background: #f8fafc; border-bottom: 1px solid #e2e8f0; }
+  .tbl.side td { border-bottom: 0; }
+  .tbl.side td::before { content: attr(data-l); display: block; font-size: .7rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #475569; margin-bottom: 2px; }
+}
 .fig { margin: 14px 0 4px; overflow-x: auto; }
 .fig svg { display: block; width: 100%; max-width: none; min-width: 560px; height: auto; }
 .fig svg text { font-family: 'Segoe UI', system-ui, sans-serif; }
@@ -542,6 +555,31 @@ document.addEventListener('DOMContentLoaded', function () {
   <div class="section red" id="rules">
     <h2>What rules apply on the site</h2>
     <p class="lead">Today, about 320 acres of the site are under the SMART Terminal agreement. The rest is unincorporated Caldwell County: "The County has no building code, fire code, zoning, or water quality regulations." (Commissioner Ed Theriot, 2023)<span class="sup"><a href="#s11">11</a></span> Under the new agreements, the whole site would follow "Development Standards" in the interlocal agreement until annexation.</p>
+    <h3 style="margin-top:14px">Side by side</h3>
+    <p class="small">What the SMART Terminal agreement requires today, and what the Daimler agreements would require instead. Section numbers are in gray.</p>
+    <div class="tbl side"><table>
+      <thead><tr><th>Topic</th><th class="sn">SMART Terminal agreement (today)</th><th class="dm">Daimler agreements</th></tr></thead>
+      <tbody>
+        <tr><th>Which City code applies</th><td data-l="SMART Terminal">The code in effect on January 17, 2023 <span class="cite">SMART 1.04.A</span></td><td data-l="Daimler">The code as it stood on March 19, 2019 <span class="cite">Interlocal Exhibit B</span></td></tr>
+        <tr><th>Stormwater runoff leaving the site</th><td data-l="SMART Terminal">Must be at least 10 percent lower than it is today, for the 2, 10, 25 and 100-year storms <span class="cite">SMART 2.04</span></td><td data-l="Daimler">Can be no higher than it is today. No 10 percent reduction. <span class="cite">2019 code 3.9.1.1.F</span></td></tr>
+        <tr><th>Flood water rising on land outside the site</th><td data-l="SMART Terminal">No rise allowed, except inside a drainage easement or road right-of-way <span class="cite">Code 3.9.1.1.B.3</span></td><td data-l="Daimler">Up to 0.10 foot (about 1.2 inches) allowed with a 2D flood model, in undeveloped areas not next to buildings, and up to 0.10 foot downstream of fill in the floodplain <span class="cite">Interlocal Exhibit B</span></td></tr>
+        <tr><th>Filling in the floodplain</th><td data-l="SMART Terminal">Flood storage that is filled must be replaced ("no net loss") <span class="cite">City Code 39.049.2</span></td><td data-l="Daimler">Not required: the rule "shall not apply" <span class="cite">Interlocal Exhibit B</span></td></tr>
+        <tr><th>Creek protection zones</th><td data-l="SMART Terminal">The code's water quality zones apply along the waterways <span class="cite">Code Ch. 6</span></td><td data-l="Daimler">Only along the Hemphill Creek and Morrison Creek 100-year floodplains <span class="cite">Interlocal Exhibit B</span></td></tr>
+        <tr><th>Pavement and roofs (impervious cover)</th><td data-l="SMART Terminal">No more than 70 percent of the whole property, 90 percent of any one lot <span class="cite">SMART 2.03</span></td><td data-l="Daimler">80 percent, the 2019 code's Heavy Industrial limit (Exhibit B does not change it) <span class="cite">2019 code</span></td></tr>
+        <tr><th>Cleaning stormwater</th><td data-l="SMART Terminal">Remove at least 70 percent of the added sediment <span class="cite">SMART 2.01</span></td><td data-l="Daimler">Remove at least 75 percent of the added sediment <span class="cite">Interlocal Exhibit B</span></td></tr>
+        <tr><th>Digging and filling the ground</th><td data-l="SMART Terminal">Up to 15 or 20 feet in mapped areas; 4 feet in floodplain areas, with a floodplain study; more than 20 feet needs Council approval <span class="cite">SMART 1.04</span></td><td data-l="Daimler">Up to 25 feet; up to 30 feet with City staff approval; more needs Council approval. No limit in floodplains, ponds or channels. <span class="cite">Interlocal Exhibit B</span></td></tr>
+        <tr><th>Building height</th><td data-l="SMART Terminal">62 feet (4 stories), the code's Heavy Industrial limit. Stacked shipping containers can reach 80 feet if 200 feet from a public road. <span class="cite">Code; SMART 1.04</span></td><td data-l="Daimler">90 feet; City staff can approve 10 percent more (99 feet) <span class="cite">Interlocal Exhibit B</span></td></tr>
+        <tr><th>Data centers</th><td data-l="SMART Terminal">Allowed (listed as a permitted use) <span class="cite">SMART Exhibit D</span></td><td data-l="Daimler">Not allowed, but the company's own computing, including artificial intelligence, can use up to half as much floor area as the factory buildings <span class="cite">380 Sections 2.17, 3.02</span></td></tr>
+        <tr><th>Smoke, odor and air emissions</th><td data-l="SMART Terminal">City performance standards apply, and manufacturing that releases volatile organic compounds "at levels unsafe for human inhalation will not be allowed" <span class="cite">SMART 2.06</span></td><td data-l="Daimler">State and federal rules only: emissions "will exclusively be subject to all applicable state and federal air quality and emissions standards" <span class="cite">Interlocal 3.8; 380 6.03(h)</span></td></tr>
+        <tr><th>Storing hazardous materials</th><td data-l="SMART Terminal">Not allowed, "except fuels contained in vehicles"; no bulk fuel storage <span class="cite">SMART Exhibit D</span></td><td data-l="Daimler">Fuels, paints, solvents, batteries and industrial gases for the plant are allowed <span class="cite">380 Exhibit J</span></td></tr>
+      </tbody>
+    </table></div>
+    <p class="small">For comparison, the City's current code (June 2026) counts on-site computing as a data center once it reaches 10 percent of a development's total floor area. (Development Code 5.1.7.10)<span class="sup"><a href="#s16">16</a></span> At the December 1 meeting, Assistant Director of Engineering Richard Reynosa stated that the SMART agreement's 10 percent runoff reduction "is not something that's proposed to be carried forward in the new standards." (meeting video, 3:59:24)<span class="sup"><a href="#s15">15</a></span></p>
+    <p class="small">Sources: SMART Terminal agreement<span class="sup"><a href="#s10">10</a></span>; Chapter 380 agreement<span class="sup"><a href="#s1">1</a></span>; interlocal agreement and Exhibit B<span class="sup"><a href="#s13">13</a></span>; City codes<span class="sup"><a href="#s16">16</a></span></p>
+
+    <details class="data">
+      <summary>Exact wording from the agreements</summary>
+      <div class="inner">
     <div class="compare">
       <div class="now">
         <h3>SMART Terminal agreement (today, about 320 acres)</h3>
@@ -570,6 +608,8 @@ document.addEventListener('DOMContentLoaded', function () {
         <p class="small" style="margin-top:6px">Source<span class="sup"><a href="#s1">1</a></span></p>
       </div>
     </div>
+      </div>
+    </details>
     <p>The interlocal agreement and the new County development agreement are to end on "the fifth (5th) anniversary of the date on which the City makes the first Grant Payment." After annexation, the site is subject to City ordinances "as modified by Section 6.09, Section 6.12, and the Development Standards." (Section 6.08)<span class="sup"><a href="#s1">1</a></span> The interlocal agreement as posted states a different term: it "shall continue (a) until the Project Site is annexed into the City; or (ii) thirty (30) years after the effective date, unless renewed by written agreement of the Parties." (Section 9.1)<span class="sup"><a href="#s13">13</a></span></p>
   </div>
 
@@ -592,7 +632,7 @@ document.addEventListener('DOMContentLoaded', function () {
       <li>Floodplain fill: the City's compensatory storage rule ("no net loss of natural floodplain storage") "shall not apply. Modifications in the floodplain shall not result in an adverse impact to downstream conditions as defined by an increase in water surface elevation of no more than 0.10&rsquo;."</li>
       <li>Water quality zones (development code Sections 6.2.2.1, 6.2.2.2 and 6.2.3.2) "shall only apply to Hemphill and Morrison Creek 100-year floodplain boundaries."</li>
       <li>Channels: side slopes "no steeper than three horizonal to one vertical" (the code says four to one); "Minimum slope of 0.10% along flowline of channel"; "Pilot channel shall not be required."</li>
-      <li>Exhibit B sets no limit on impervious cover and no reduction in peak runoff rates.</li>
+      <li>Exhibit B does not change the 2019 code's impervious cover limit for Heavy Industrial (80 percent) and sets no reduction in peak runoff rates.</li>
     </ul>
 
     <h3>Grading, buildings and site layout</h3>
@@ -671,7 +711,8 @@ document.addEventListener('DOMContentLoaded', function () {
       <li id="s12"><strong>Kimley-Horn</strong>, <a href="https://legistar2.granicus.com/san-marcos-tx/attachments/0fbe7d58-2d59-4dc0-8c8f-0e9d754c729e.pdf" target="_blank" rel="noopener">PDA-22-07(B) Resolution Attachment 1: Concept Plan</a> (Exhibit B: Conceptual Land Use Plan for the remaining land).</li>
       <li id="s13"><strong>City of San Marcos and Caldwell County</strong>, Interlocal Cooperative Agreement for Regulation of Development within the Hercules Tract, with Exhibit B "Development Standards and Permitting Process," draft attached to <a href="https://san-marcos-tx.legistar.com/LegislationDetail.aspx?ID=8331212&amp;GUID=25A888D1-B514-4FFC-B5DE-1350F2ADC98D" target="_blank" rel="noopener">Resolution 2026-219R</a> on November 25, 2026 (<a href="docs/city-res-2026-219r-interlocal-agreement-2026-11-25.pdf" target="_blank" rel="noopener">archived copy</a>, converted to PDF from the posted Word file).</li>
       <li id="s14"><strong>City of San Marcos GIS</strong>, Planning Case layer, <a href="https://smgis.sanmarcostx.gov/arcgis/rest/services/Planning/PlanningFeatures/MapServer/15/query?where=CaseNumber%3D%27PDA-26-01%27&amp;outFields=CaseNumber,ProjectName,CaseType,Status,ProjectDescription,Address,Meeting1,Meeting2,Meeting3&amp;returnGeometry=false&amp;f=html" target="_blank" rel="noopener">case PDA-26-01</a>, and Proposed Development layer (611.0-acre outline), checked November 28, 2026.</li>
-      <li id="s15"><strong>City of San Marcos</strong>, City Council regular meeting, December 1, 2026 (<a href="https://san-marcos-tx.legistar.com/MeetingDetail.aspx?LEGID=2186&amp;GID=395&amp;G=A985C174-8730-492A-8B08-D94B09C5E27D" target="_blank" rel="noopener">meeting record</a>). Votes and minutes not yet posted as of December 2, 2026.</li>
+      <li id="s15"><strong>City of San Marcos</strong>, City Council regular meeting, December 1, 2026 (<a href="https://san-marcos-tx.legistar.com/MeetingDetail.aspx?LEGID=2186&amp;GID=395&amp;G=A985C174-8730-492A-8B08-D94B09C5E27D" target="_blank" rel="noopener">meeting record</a>; <a href="https://san-marcos-tx.granicus.com/player/clip/2757?view_id=9" target="_blank" rel="noopener">meeting video</a>). Votes and minutes not yet posted as of December 4, 2026.</li>
+      <li id="s16"><strong>City of San Marcos</strong>, San Marcos Development Code: Section 3.9.1.1 (drainage) and the Heavy Industrial district standards as of March 19, 2019 (not changed by the 2019-2021 amendments) and as amended November 3, 2021; Section 5.1.7.10 (Data Center) as amended June 16, 2026 (Ord. 2026-08); City Code of Ordinances Section 39.049.2 (compensatory storage).</li>
     </ol>
   </div>
 

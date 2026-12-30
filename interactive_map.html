@@ -326,7 +326,7 @@ document.addEventListener('DOMContentLoaded', function () {
     .setView(hasView ? [hv[0], hv[1]] : HOME[0], hasView ? hv[2] : HOME[1]);
   L.control.scale({ imperial: true, metric: false }).addTo(map);
   window.__map = map; // read by tools/map/snap (regenerates the map images used on other pages)
-  var DATA_VERSION = '2026-12-30a'; // bump when maps/data files change so browsers fetch fresh copies
+  var DATA_VERSION = '2026-12-30b'; // bump when maps/data files change so browsers fetch fresh copies
 
   var bases = {
     'Aerial 2025 (Esri)': L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
@@ -696,6 +696,10 @@ document.addEventListener('DOMContentLoaded', function () {
         style: { color: '#ffffff', weight: 2, fillColor: '#FF0000', fillOpacity: 0.5 },
         label: function (p, l) { return p.prop_id === 11709 ? [l.getBounds().getCenter(), 'LCRA power plant'] : null; },
         popup: function (p) { return parcel(p, '<br><b>LCRA Timmerman Power Plant</b><br>A natural gas peaker plant of about 380 megawatts in two units, each with 10 reciprocating engines. The Lower Colorado River Authority says Unit 1 connected to the grid in August 2025 and Unit 2 in April 2026, on a 51-acre site near Maxwell. Shown are the appraisal district parcels there owned by LCRA and LCRA Transmission Services Corporation. TCEQ air registration: standard permit for electric generating units <b>172123</b> (issued Mar. 28, 2023; 636 Church St, Maxwell).<br><a href="https://www.lcra.org/energy/electric-power/facilities/timmerman-power-plant/" target="_blank" rel="noopener">LCRA: Timmerman Power Plant</a>'); } },
+      { id: 'lcra1966', file: 'lcra_fm1966.geojson', name: 'LCRA land on FM 1966 and Farmers Rd', note: 'About 160 acres bought by LCRA on Dec. 16, 2025; the 16-inch LCRA-Ferguson gas line crosses it', on: false, kind: 'fill', pane: 'p_small',
+        style: { color: '#ffffff', weight: 2, dashArray: '6 4', fillColor: '#FF0000', fillOpacity: 0.25 },
+        label: function (p, l) { return p.prop_id === 11800 ? [l.getBounds().getCenter(), 'LCRA land (FM 1966)'] : null; },
+        popup: function (p) { return parcel(p, '<br><b>Lower Colorado River Authority land on FM 1966 and Farmers Road</b><br>LCRA bought this parcel and its neighbor on Dec. 16, 2025 (Caldwell County doc. 2025-009166): ' + cadLink(11800) + ' (155.863 acres, 2176 FM 1966) and ' + cadLink(11795) + ' (4.538 acres, 3321 Farmers Rd). It is about 2 miles north of LCRA&#39;s Timmerman Power Plant.<br>The Railroad Commission&#39;s pipeline map shows the 16-inch LCRA-Ferguson Plant Gas System line (Petroleum Fuels Company), the line that serves Timmerman, crossing this parcel. Kinder Morgan&#39;s 42-inch Permian Highway Pipeline is about a mile north. TCEQ&#39;s Central Registry lists an LCRA site at 3321 Farmers Rd named &quot;Farmers Road Project&quot; (RN112369475).<br>Separately, ERCOT&#39;s interconnection queue (Generation Interconnection Status report, Nov. 2026) lists three LCRA &quot;Schneider&quot; generation projects in Caldwell County: two natural gas reciprocating-engine units of about 113 megawatts each and an 880-megawatt combined-cycle unit, with commercial operation planned for 2032-2033. The queue gives the county but not the site.<br>Other sources: Railroad Commission of Texas pipeline data; TCEQ Central Registry; ERCOT'); } },
       { id: 'rail', file: 'railroad.geojson', name: 'Railroad', note: 'OpenStreetMap', on: true, kind: 'line', pane: 'p_line',
         casing: { weight: 3, color: '#111827', opacity: 1 },
         style: { color: '#ffffff', weight: 3, dashArray: '8 8' },
